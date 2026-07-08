@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+
+<html lang="vi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>TIEN HOC REG 2026</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+body{
+margin:0;
+font-family:Inter,system-ui,sans-serif;
+background:
+radial-gradient(circle at top,#2563eb55,transparent 35%),
+radial-gradient(circle at bottom right,#7c3aed55,transparent 35%),
+#050816;
+color:#fff;
+}
+.glass{
+background:rgba(255,255,255,.06);
+backdrop-filter:blur(22px);
+border:1px solid rgba(255,255,255,.12);
+border-radius:28px;
+box-shadow:0 20px 60px rgba(0,0,0,.35);
+transition:.3s;
+}
+.glass:hover{transform:translateY(-3px);border-color:#60a5fa;}
+.switch{appearance:none;width:56px;height:32px;background:#374151;border-radius:99px;position:relative;cursor:pointer;transition:.25s}
+.switch:before{content:"";position:absolute;width:24px;height:24px;border-radius:50%;background:#fff;left:4px;top:4px;transition:.25s}
+.switch:checked{background:linear-gradient(90deg,#22c55e,#3b82f6)}
+.switch:checked:before{left:28px}
+.badge{background:linear-gradient(90deg,#3b82f6,#8b5cf6);padding:6px 14px;border-radius:999px;font-size:12px}
+</style>
+</head>
+<body><audio id="bgm" loop="True" src="v14044g50000d1tmt87og65o445bm3b0.mp3"></audio><button id="musicBtn" style="position:fixed;top:20px;right:20px;z-index:999;padding:10px 16px;border-radius:12px;">🔊 Bật nhạc</button>
+<div class="max-w-5xl mx-auto p-6">
+<div class="glass p-8 text-center mb-6">
+<div class="badge inline-block mb-4">2026 PREMIUM UI</div>
+<h1 class="text-4xl font-black">⚡ TIEN HOC REG</h1>
+<p class="text-white/70 mt-2">Performance Control Panel</p>
+<a class="inline-block mt-6 px-6 py-3 rounded-2xl bg-green-500 hover:bg-green-400 font-bold" href="https://zalo.me/g/yoqibc4yfxexxgsglzyq">💬 Tham gia Zalo</a>
+</div>
+<div class="grid md:grid-cols-2 gap-5">
+<div class="glass p-6 flex justify-between items-center">
+<div><div class="font-bold text-lg">⚡ BOOST FPS</div><div class="text-white/60 text-sm">Ép xung tối ưu hiệu năng</div></div>
+<input class="switch" id="s0" type="checkbox"/>
+</div>
+<div class="glass p-6 flex justify-between items-center">
+<div><div class="font-bold text-lg">🧠 HARDWARE TURBO</div><div class="text-white/60 text-sm">Giải phóng tài nguyên</div></div>
+<input class="switch" id="s1" type="checkbox"/>
+</div>
+<div class="glass p-6 flex justify-between items-center">
+<div><div class="font-bold text-lg">🎯 STABLE TOUCH</div><div class="text-white/60 text-sm">Giảm độ trễ cảm ứng</div></div>
+<input class="switch" id="s2" type="checkbox"/>
+</div>
+<div class="glass p-6 flex justify-between items-center">
+<div><div class="font-bold text-lg">📱 FIX RUNG</div><div class="text-white/60 text-sm">Ổn định hiển thị</div></div>
+<input class="switch" id="s3" type="checkbox"/>
+</div>
+<div class="glass p-6 flex justify-between items-center md:col-span-2">
+<div><div class="font-bold text-lg">🚀 GAME DPI BOOSTER</div><div class="text-white/60 text-sm">Tăng độ nhạy DPI</div></div>
+<input class="switch" id="s4" type="checkbox"/>
+</div>
+</div></div><script>
+const a=document.getElementById('bgm'),b=document.getElementById('musicBtn');
+let on=false;
+b.onclick=async()=>{if(!on){try{await a.play();on=true;b.textContent='🔇 Tắt nhạc';}catch(e){}}else{a.pause();on=false;b.textContent='🔊 Bật nhạc';}};
+</script></body></html>
